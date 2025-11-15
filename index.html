@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Weather App</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo-nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-cloud"></i>
+                <span>Weather</span>
+                <span class="tagline">tagline goes here</span>
+            </div>
+            <nav class="main-nav">
+                <a href="#" class="active">Home</a>
+                <a href="#">News</a>
+                <a href="#">Live cameras</a>
+                <a href="#">Photos</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-content">
+        <div class="search-section">
+            <input type="text" id="cityInput" placeholder="Find your location...">
+            <button id="findBtn">Find</button>
+            <div id="suggestions" class="suggestions-dropdown"></div>
+        </div>
+
+        <div class="weather-display">
+            <div id="weatherCards" class="weather-cards-container">
+                <div class="weather-card today-card">
+                    <div class="card-header">
+                        <span id="day0"></span>
+                        <span id="date0"></span>
+                    </div>
+                    <div class="card-body">
+                        <h3 id="city0"></h3>
+                        <div class="temp-icon">
+                            <span class="temp-large" id="temp0"></span>
+                            <img id="icon0" alt="Weather icon">
+                        </div>
+                        <p class="description" id="desc0"></p>
+                    </div>
+                    <div class="card-footer">
+                        <div class="detail"><i class="fa-solid fa-cloud-rain"></i> <span id="rain0"></span></div>
+                        <div class="detail"><i class="fa-solid fa-wind"></i> <span id="wind0"></span></div>
+                        <div class="detail"><i class="fa-solid fa-compass"></i> <span id="direction0"></span></div>
+                    </div>
+                </div>
+
+                <div class="weather-card next-card">
+                    <div class="card-header">
+                        <span id="day1"></span>
+                    </div>
+                    <div class="card-body-small">
+                        <img id="icon1" alt="Weather icon">
+                        <span class="temp-high" id="tempHigh1"></span>
+                        <span class="temp-low" id="tempLow1"></span>
+                        <p class="description-small" id="desc1"></p>
+                    </div>
+                </div>
+
+                <div class="weather-card next-card">
+                    <div class="card-header">
+                        <span id="day2"></span>
+                    </div>
+                    <div class="card-body-small">
+                        <img id="icon2" alt="Weather icon">
+                        <span class="temp-high" id="tempHigh2"></span>
+                        <span class="temp-low" id="tempLow2"></span>
+                        <p class="description-small" id="desc2"></p>
+                    </div>
+                </div>
+            </div>
+            <p id="errorMessage" class="error-message"></p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="subscribe-form">
+                <input type="email" placeholder="Enter your email to subscribe...">
+                <button>Subscribe</button>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-google-plus-g"></i></a>
+                <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+            </div>
+        </div>
+        <p class="copyright">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+    </footer>
+
+    <script src="js/scrpt.js"></script>
+</body>
+</html>
